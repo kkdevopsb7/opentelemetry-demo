@@ -34,7 +34,7 @@ spec:
           image: 'ghcr.io/open-telemetry/demo:1.12.0-currencyservice'
           imagePullPolicy: IfNotPresent
           ports:
-            
+        #    
             - containerPort: 8080
               name: service
           env:
